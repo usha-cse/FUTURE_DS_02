@@ -98,3 +98,7 @@ It also identified associations between longer customer tenure, additional servi
 By combining Python-based exploratory data analysis with an interactive Power BI dashboard, this project demonstrates how customer data can be transformed into meaningful business insights and practical retention strategies.
 
 The ultimate goal is to help businesses move beyond identifying churn and make informed decisions that improve customer experience, strengthen loyalty, and support long-term customer retention.
+
+## 👩‍💻 Author
+
+**Usha K**
